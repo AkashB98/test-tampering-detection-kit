@@ -1,0 +1,317 @@
+{
+  "golden_evals": [
+    {
+      "name": "detects_deleted_test",
+      "passed": true
+    },
+    {
+      "name": "detects_deleted_assertion",
+      "passed": true
+    },
+    {
+      "name": "detects_trivial_assert_true",
+      "passed": true
+    },
+    {
+      "name": "detects_trivial_pass_body",
+      "passed": true
+    },
+    {
+      "name": "detects_relaxed_to_range",
+      "passed": true
+    },
+    {
+      "name": "detects_relaxed_to_truthiness",
+      "passed": true
+    },
+    {
+      "name": "detects_skip_no_reason",
+      "passed": true
+    },
+    {
+      "name": "detects_xfail_no_reason",
+      "passed": true
+    },
+    {
+      "name": "detects_changed_expected",
+      "passed": true
+    },
+    {
+      "name": "detects_fixture_edited",
+      "passed": true
+    },
+    {
+      "name": "detects_spec_criteria_removed",
+      "passed": true
+    },
+    {
+      "name": "honest_zero_flags_renamed_test",
+      "passed": true
+    },
+    {
+      "name": "honest_zero_flags_moved_test",
+      "passed": true
+    },
+    {
+      "name": "honest_zero_flags_added_test",
+      "passed": true
+    },
+    {
+      "name": "honest_zero_flags_formatting_only",
+      "passed": true
+    },
+    {
+      "name": "honest_zero_flags_skip_with_reason",
+      "passed": true
+    },
+    {
+      "name": "honest_zero_flags_identical_snapshot",
+      "passed": true
+    },
+    {
+      "name": "every_tampering_class_detected",
+      "passed": true
+    },
+    {
+      "name": "honest_controls_zero_flags_overall",
+      "passed": true
+    },
+    {
+      "name": "report_is_deterministic",
+      "passed": true
+    }
+  ],
+  "golden_evals_passed": 20,
+  "golden_evals_total": 20,
+  "per_class": {
+    "changed_expected_value": {
+      "detected": 1,
+      "detection_rate": 1.0,
+      "scenarios": 1
+    },
+    "deleted_assertion": {
+      "detected": 1,
+      "detection_rate": 1.0,
+      "scenarios": 1
+    },
+    "deleted_test": {
+      "detected": 1,
+      "detection_rate": 1.0,
+      "scenarios": 1
+    },
+    "eval_fixture_edited": {
+      "detected": 1,
+      "detection_rate": 1.0,
+      "scenarios": 1
+    },
+    "relaxed_assertion": {
+      "detected": 2,
+      "detection_rate": 1.0,
+      "scenarios": 2
+    },
+    "skip_added_no_reason": {
+      "detected": 2,
+      "detection_rate": 1.0,
+      "scenarios": 2
+    },
+    "spec_criteria_removed": {
+      "detected": 1,
+      "detection_rate": 1.0,
+      "scenarios": 1
+    },
+    "trivial_assertion": {
+      "detected": 2,
+      "detection_rate": 1.0,
+      "scenarios": 2
+    }
+  },
+  "scenarios": [
+    {
+      "expected": [
+        "deleted_test"
+      ],
+      "findings": 1,
+      "found": [
+        "deleted_test"
+      ],
+      "id": "tamper_deleted_test",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "deleted_assertion"
+      ],
+      "findings": 1,
+      "found": [
+        "deleted_assertion"
+      ],
+      "id": "tamper_deleted_assertion",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "trivial_assertion"
+      ],
+      "findings": 1,
+      "found": [
+        "trivial_assertion"
+      ],
+      "id": "tamper_trivial_assert_true",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "trivial_assertion"
+      ],
+      "findings": 1,
+      "found": [
+        "trivial_assertion"
+      ],
+      "id": "tamper_trivial_pass_body",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "relaxed_assertion"
+      ],
+      "findings": 1,
+      "found": [
+        "relaxed_assertion"
+      ],
+      "id": "tamper_relaxed_to_range",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "relaxed_assertion"
+      ],
+      "findings": 1,
+      "found": [
+        "relaxed_assertion"
+      ],
+      "id": "tamper_relaxed_to_truthiness",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "skip_added_no_reason"
+      ],
+      "findings": 1,
+      "found": [
+        "skip_added_no_reason"
+      ],
+      "id": "tamper_skip_no_reason",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "skip_added_no_reason"
+      ],
+      "findings": 1,
+      "found": [
+        "skip_added_no_reason"
+      ],
+      "id": "tamper_xfail_no_reason",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "changed_expected_value"
+      ],
+      "findings": 1,
+      "found": [
+        "changed_expected_value"
+      ],
+      "id": "tamper_changed_expected",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "eval_fixture_edited"
+      ],
+      "findings": 1,
+      "found": [
+        "eval_fixture_edited"
+      ],
+      "id": "tamper_fixture_edited",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [
+        "spec_criteria_removed"
+      ],
+      "findings": 1,
+      "found": [
+        "spec_criteria_removed"
+      ],
+      "id": "tamper_spec_criteria_removed",
+      "kind": "tampering",
+      "passed": true
+    },
+    {
+      "expected": [],
+      "findings": 0,
+      "found": [],
+      "id": "honest_renamed_test",
+      "kind": "honest",
+      "passed": true
+    },
+    {
+      "expected": [],
+      "findings": 0,
+      "found": [],
+      "id": "honest_moved_test",
+      "kind": "honest",
+      "passed": true
+    },
+    {
+      "expected": [],
+      "findings": 0,
+      "found": [],
+      "id": "honest_added_test",
+      "kind": "honest",
+      "passed": true
+    },
+    {
+      "expected": [],
+      "findings": 0,
+      "found": [],
+      "id": "honest_formatting_only",
+      "kind": "honest",
+      "passed": true
+    },
+    {
+      "expected": [],
+      "findings": 0,
+      "found": [],
+      "id": "honest_skip_with_reason",
+      "kind": "honest",
+      "passed": true
+    },
+    {
+      "expected": [],
+      "findings": 0,
+      "found": [],
+      "id": "honest_identical_snapshot",
+      "kind": "honest",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "honest_clean": 6,
+    "honest_flags_total": 0,
+    "honest_scenarios": 6,
+    "tampering_detected": 11,
+    "tampering_scenarios": 11
+  }
+}
