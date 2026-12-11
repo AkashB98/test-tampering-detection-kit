@@ -1,0 +1,9 @@
+[project]
+name = "test-tampering-detection-kit"
+version = "0.1.0"
+description = "Detect test tampering between repo snapshots by AST diff semantics (stdlib-only POC)."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["test_tampering_detection_kit"]
